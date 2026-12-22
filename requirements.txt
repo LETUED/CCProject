@@ -60,7 +60,7 @@ python-gitlab==3.0.0
 PyYAML==6.0
 readchar==4.2.0
 readme_renderer==44.0
-requests==2.26.0
+requests==2.33.0
 requests-toolbelt==1.0.0
 rfc3986==2.0.0
 rich==13.8.1
