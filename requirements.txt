@@ -24,7 +24,7 @@ google-crc32c==1.6.0
 google-resumable-media==2.7.2
 googleapis-common-protos==1.65.0
 heroku3==5.2.1
-idna==3.10
+idna==3.15
 importlib_metadata==8.5.0
 iniconfig==2.0.0
 inquirer==3.4.0
